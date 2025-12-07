@@ -1,0 +1,54 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:player_head",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:profile": {
+                                    "properties": [
+                                        {
+                                            "name": "textures",
+                                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2FlYWI1MjM1MjBjOWM1MzFmODhmYWEyYWNmODk3ZGZiNjhlNmNmMzUxMDY1OTdkNmIyNmVjMGMwZDhlYTc0OCJ9fX0="
+                                        }
+                                    ]
+                                },
+                                "minecraft:item_name": "Clownfish Head"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "rolls": 0.0000000714959,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:player_head",
+                    "functions": [
+                        {
+                            "function": "minecraft:set_components",
+                            "components": {
+                                "minecraft:profile": {
+                                    "properties": [
+                                        {
+                                            "name": "textures",
+                                            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNlNjY4ODZhMzRlZWJiNTIwMzBmMGYzM2ZiZTYwYjcwYzY3ZGRjOTE4ZmFlZTQ1YTQyN2QzZjY4NzMwM2E4In19fQ=="
+                                        }
+                                    ]
+                                },
+                                "minecraft:item_name": "Golden Clownfish Head"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

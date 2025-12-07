@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:flopper/black/active
+advancement grant @s only craftish37:flopper/blue/active
+advancement grant @s only craftish37:flopper/brown/active
+advancement grant @s only craftish37:flopper/cyan/active
+advancement grant @s only craftish37:flopper/gray/active
+advancement grant @s only craftish37:flopper/green/active
+advancement grant @s only craftish37:flopper/light_blue/active
+advancement grant @s only craftish37:flopper/light_gray/active
+advancement grant @s only craftish37:flopper/lime/active
+advancement grant @s only craftish37:flopper/magenta/active
+advancement grant @s only craftish37:flopper/orange/active
+advancement grant @s only craftish37:flopper/pink/active
+advancement grant @s only craftish37:flopper/purple/active
+advancement grant @s only craftish37:flopper/red/active
+advancement grant @s only craftish37:flopper/white/active
+advancement grant @s only craftish37:flopper/yellow/active

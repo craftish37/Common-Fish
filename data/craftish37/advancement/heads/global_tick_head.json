@@ -1,0 +1,8 @@
+{
+    "parent": "craftish37:heads/global_sunstreak_head",
+    "criteria": {
+        "category_unlock": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

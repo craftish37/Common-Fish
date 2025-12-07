@@ -1,0 +1,32 @@
+{
+    "parent": "craftish37:heads/blockfish/black/pattern_yellow_head",
+    "criteria": {
+        "got_head_active": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEwZGU4NDU2OWQ5NGIyMmIzZjAyYTZlMzE3NGU0ZGRmZWZkNmIwYzIwYWY2ZWEwM2IwN2NkZTQ4YzVkMzFhMyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "got_head_active"
+        ]
+    ]
+}

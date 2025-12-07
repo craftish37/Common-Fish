@@ -1,0 +1,74 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDcwYTY4Y2YwYTc5MDkwOGQwMjc0ZmFhNDgxMTU3MWMxOTIyZDkxZjY4MTFkMjQ3OTZjYjI4Yzc3YjZlMTdhMyJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.catch.type_bodyColor.title",
+            "with": [
+                {
+                    "translate": "fish.type.snooper"
+                },
+                {
+                    "translate": "fish.color.green"
+                }
+            ]
+        },
+        "description": {
+            "translate": "advancement.catch.type_bodyColor.description",
+            "with": [
+                {
+                    "translate": "fish.type.snooper"
+                },
+                {
+                    "translate": "fish.color.green"
+                }
+            ]
+        },
+        "background": "minecraft:block/tube_coral_block",
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:heads/snooper/main_head",
+    "criteria": {
+        "got_head_body_green": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDcwYTY4Y2YwYTc5MDkwOGQwMjc0ZmFhNDgxMTU3MWMxOTIyZDkxZjY4MTFkMjQ3OTZjYjI4Yzc3YjZlMTdhMyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "got_head_body_green"
+        ]
+    ]
+}

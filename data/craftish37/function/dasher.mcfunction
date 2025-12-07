@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:dasher/black/active
+advancement grant @s only craftish37:dasher/blue/active
+advancement grant @s only craftish37:dasher/brown/active
+advancement grant @s only craftish37:dasher/cyan/active
+advancement grant @s only craftish37:dasher/gray/active
+advancement grant @s only craftish37:dasher/green/active
+advancement grant @s only craftish37:dasher/light_blue/active
+advancement grant @s only craftish37:dasher/light_gray/active
+advancement grant @s only craftish37:dasher/lime/active
+advancement grant @s only craftish37:dasher/magenta/active
+advancement grant @s only craftish37:dasher/orange/active
+advancement grant @s only craftish37:dasher/pink/active
+advancement grant @s only craftish37:dasher/purple/active
+advancement grant @s only craftish37:dasher/red/active
+advancement grant @s only craftish37:dasher/white/active
+advancement grant @s only craftish37:dasher/yellow/active

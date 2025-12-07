@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:clayfish/black/active
+advancement grant @s only craftish37:clayfish/blue/active
+advancement grant @s only craftish37:clayfish/brown/active
+advancement grant @s only craftish37:clayfish/cyan/active
+advancement grant @s only craftish37:clayfish/gray/active
+advancement grant @s only craftish37:clayfish/green/active
+advancement grant @s only craftish37:clayfish/light_blue/active
+advancement grant @s only craftish37:clayfish/light_gray/active
+advancement grant @s only craftish37:clayfish/lime/active
+advancement grant @s only craftish37:clayfish/magenta/active
+advancement grant @s only craftish37:clayfish/orange/active
+advancement grant @s only craftish37:clayfish/pink/active
+advancement grant @s only craftish37:clayfish/purple/active
+advancement grant @s only craftish37:clayfish/red/active
+advancement grant @s only craftish37:clayfish/white/active
+advancement grant @s only craftish37:clayfish/yellow/active

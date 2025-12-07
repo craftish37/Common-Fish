@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:brinely/black/active
+advancement grant @s only craftish37:brinely/blue/active
+advancement grant @s only craftish37:brinely/brown/active
+advancement grant @s only craftish37:brinely/cyan/active
+advancement grant @s only craftish37:brinely/gray/active
+advancement grant @s only craftish37:brinely/green/active
+advancement grant @s only craftish37:brinely/light_blue/active
+advancement grant @s only craftish37:brinely/light_gray/active
+advancement grant @s only craftish37:brinely/lime/active
+advancement grant @s only craftish37:brinely/magenta/active
+advancement grant @s only craftish37:brinely/orange/active
+advancement grant @s only craftish37:brinely/pink/active
+advancement grant @s only craftish37:brinely/purple/active
+advancement grant @s only craftish37:brinely/red/active
+advancement grant @s only craftish37:brinely/white/active
+advancement grant @s only craftish37:brinely/yellow/active

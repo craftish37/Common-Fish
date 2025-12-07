@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:glitter/black/active
+advancement grant @s only craftish37:glitter/blue/active
+advancement grant @s only craftish37:glitter/brown/active
+advancement grant @s only craftish37:glitter/cyan/active
+advancement grant @s only craftish37:glitter/gray/active
+advancement grant @s only craftish37:glitter/green/active
+advancement grant @s only craftish37:glitter/light_blue/active
+advancement grant @s only craftish37:glitter/light_gray/active
+advancement grant @s only craftish37:glitter/lime/active
+advancement grant @s only craftish37:glitter/magenta/active
+advancement grant @s only craftish37:glitter/orange/active
+advancement grant @s only craftish37:glitter/pink/active
+advancement grant @s only craftish37:glitter/purple/active
+advancement grant @s only craftish37:glitter/red/active
+advancement grant @s only craftish37:glitter/white/active
+advancement grant @s only craftish37:glitter/yellow/active

@@ -1,0 +1,68 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU1ZDU1YmUyNDYzZDQyOTU5M2FmZjQ3YmU2YTI5ZGQyM2M0ZDQxNzU1MTA3ODQ1ZjMzYWI4YTBmNzZlZWU0MCJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.catch.type.title",
+            "with": [
+                {
+                    "translate": "fish.type.snooper"
+                }
+            ]
+        },
+        "description": {
+            "translate": "advancement.catch.type.description",
+            "with": [
+                {
+                    "translate": "fish.type.snooper"
+                }
+            ]
+        },
+        "background": "minecraft:block/tube_coral_block",
+        "frame": "goal",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:heads/global_kob_head",
+    "criteria": {
+        "got_head_global_snooper": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU1ZDU1YmUyNDYzZDQyOTU5M2FmZjQ3YmU2YTI5ZGQyM2M0ZDQxNzU1MTA3ODQ1ZjMzYWI4YTBmNzZlZWU0MCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "got_head_global_snooper"
+        ]
+    ]
+}

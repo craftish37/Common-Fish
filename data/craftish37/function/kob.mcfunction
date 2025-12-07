@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:kob/black/active
+advancement grant @s only craftish37:kob/blue/active
+advancement grant @s only craftish37:kob/brown/active
+advancement grant @s only craftish37:kob/cyan/active
+advancement grant @s only craftish37:kob/gray/active
+advancement grant @s only craftish37:kob/green/active
+advancement grant @s only craftish37:kob/light_blue/active
+advancement grant @s only craftish37:kob/light_gray/active
+advancement grant @s only craftish37:kob/lime/active
+advancement grant @s only craftish37:kob/magenta/active
+advancement grant @s only craftish37:kob/orange/active
+advancement grant @s only craftish37:kob/pink/active
+advancement grant @s only craftish37:kob/purple/active
+advancement grant @s only craftish37:kob/red/active
+advancement grant @s only craftish37:kob/white/active
+advancement grant @s only craftish37:kob/yellow/active

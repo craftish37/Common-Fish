@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:sunstreak/black/active
+advancement grant @s only craftish37:sunstreak/blue/active
+advancement grant @s only craftish37:sunstreak/brown/active
+advancement grant @s only craftish37:sunstreak/cyan/active
+advancement grant @s only craftish37:sunstreak/gray/active
+advancement grant @s only craftish37:sunstreak/green/active
+advancement grant @s only craftish37:sunstreak/light_blue/active
+advancement grant @s only craftish37:sunstreak/light_gray/active
+advancement grant @s only craftish37:sunstreak/lime/active
+advancement grant @s only craftish37:sunstreak/magenta/active
+advancement grant @s only craftish37:sunstreak/orange/active
+advancement grant @s only craftish37:sunstreak/pink/active
+advancement grant @s only craftish37:sunstreak/purple/active
+advancement grant @s only craftish37:sunstreak/red/active
+advancement grant @s only craftish37:sunstreak/white/active
+advancement grant @s only craftish37:sunstreak/yellow/active

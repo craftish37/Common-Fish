@@ -1,0 +1,16 @@
+advancement grant @s only craftish37:snooper/black/active
+advancement grant @s only craftish37:snooper/blue/active
+advancement grant @s only craftish37:snooper/brown/active
+advancement grant @s only craftish37:snooper/cyan/active
+advancement grant @s only craftish37:snooper/gray/active
+advancement grant @s only craftish37:snooper/green/active
+advancement grant @s only craftish37:snooper/light_blue/active
+advancement grant @s only craftish37:snooper/light_gray/active
+advancement grant @s only craftish37:snooper/lime/active
+advancement grant @s only craftish37:snooper/magenta/active
+advancement grant @s only craftish37:snooper/orange/active
+advancement grant @s only craftish37:snooper/pink/active
+advancement grant @s only craftish37:snooper/purple/active
+advancement grant @s only craftish37:snooper/red/active
+advancement grant @s only craftish37:snooper/white/active
+advancement grant @s only craftish37:snooper/yellow/active

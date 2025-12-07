@@ -1,0 +1,80 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTc0MjZkZmUwMDYwYmI0MDQzMzQ0M2E0MmY1NmZiZjBjYmI5ZTM2ZTI5MDUxZjMzZTU2NmFiOGMxNWFkZTk3NSJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.catch.type_bodyColor_patternColor.title",
+            "with": [
+                {
+                    "translate": "fish.type.kob"
+                },
+                {
+                    "translate": "fish.color.magenta"
+                },
+                {
+                    "translate": "fish.color.orange"
+                }
+            ]
+        },
+        "description": {
+            "translate": "advancement.catch.type_bodyColor_patternColor.description",
+            "with": [
+                {
+                    "translate": "fish.type.kob"
+                },
+                {
+                    "translate": "fish.color.magenta"
+                },
+                {
+                    "translate": "fish.color.orange"
+                }
+            ]
+        },
+        "background": "minecraft:block/tube_coral_block",
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:heads/kob/magenta/pattern_magenta_head",
+    "criteria": {
+        "got_head_pattern_orange": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTc0MjZkZmUwMDYwYmI0MDQzMzQ0M2E0MmY1NmZiZjBjYmI5ZTM2ZTI5MDUxZjMzZTU2NmFiOGMxNWFkZTk3NSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "got_head_pattern_orange"
+        ]
+    ]
+}

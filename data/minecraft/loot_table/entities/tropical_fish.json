@@ -1,0 +1,42 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:alternatives",
+                    "children": [
+                        {
+                            "type": "minecraft:loot_table",
+                            "value": "craftish37:common_fish/head_variants/tropical_fish",
+                            "conditions": [
+                                {
+                                    "condition": "minecraft:all_of",
+                                    "terms": [
+                                        {
+                                            "condition": "minecraft:reference",
+                                            "name": "craftish37:common_fish/player_kill"
+                                        },
+                                        {
+                                            "condition": "minecraft:reference",
+                                            "name": "craftish37:common_fish/tropical_fish"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "craftish37:common_fish/drops/tropical_fish"
+                }
+            ]
+        }
+    ]
+}
