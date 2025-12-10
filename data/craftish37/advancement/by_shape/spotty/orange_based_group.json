@@ -1,0 +1,429 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:custom_name": "{\"italic\":false,\"text\":\"Orange Group\"}",
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmNmODdlOGVhYTU3YjA1YzlmMDBlZWNiNGFlZWNiZjk2YTA1MzJiZGVmYmZkOThiZjgxZTNlMDc2YTMwMDFmZCJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": "Orange Group",
+        "description": "All 16 orange spotty variants",
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:by_shape/spotty/root",
+    "criteria": {
+        "spotty_orange_black": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQwMzBkOWVjYTNmNGE3NzllZTk3ZmQzY2ZmMjFjN2IxYTRlYWFhNTIyYmEwM2FlMjlmMmJiYWJmZWZhN2I5ZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZmMzg1MmUyODgwZDczNGM1Y2EwYTdkNDNjY2JkZWU3Y2E1ZTJjNDYyMmYyZWE4NjYyNmJlYWFhYjFmZmRiZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_brown": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQ2OTFjNzFhNTliODE3MDRjMmU0MjYyZDRjZjU3ZjZkMWRkNDkwNTdlOTJkMzg5YWU3NWFhN2YyMGNkMTMyOSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_cyan": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2U3NjA5MWRlY2Q4MThjMzcwMDM4YjFkNWZhYTc2MjBiYTAwNDFmOTFjYTRlMDIxMjk5N2E2MjY1OWNhZDI1MyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTI3OTczOGMyMzk1NTNlMGRlMmMxMjhhNzE1M2U4ZGI1MWJhMjE4ZGM2ZTZiODFkY2M1NWNjYmI2NThmZTFlMyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_green": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZiMTU3NTI0MDhiODY0MThkMGI5NjQzNTc0NDY5YmUxMGRjYjc2MjkwMDE4YTA4YmI1YTE1NDk1MDhkZWI4YyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_light_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmFhNTFkY2EwNDQwYWRlYjE2YzczNjM4ZGJiNzI0Nzc0M2I0N2QxYTlkMzNiNjk1YjQyYWFjNjAwOTdkYWMyYSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_light_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjJhNDU1NDQ1OWI2ZjhjODk0ZGI1MmU5NTMwYTVlZjI4ZjBjNjQyNTQ2NzI5NDRmZjNjMDUzNDI3ZGNiMGUwZCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_lime": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmI0M2VmZjY1ZDJlODU1YjhkOWZhYzY3YjgzY2RmZWNkZmI5NzU1NWI1NmIxMTM3OGQ3ZTY5NDVhOWQyNWY1OCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_magenta": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjIzNGY5NWU0MTFlNzZiMTdhMGZmYWJlZGMyNDM2NDdjZmQ3YzQ0NmEzMTYzYzFlOWNjODUwYTJjZjI2MTBjZCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_orange": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmNmODdlOGVhYTU3YjA1YzlmMDBlZWNiNGFlZWNiZjk2YTA1MzJiZGVmYmZkOThiZjgxZTNlMDc2YTMwMDFmZCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_pink": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk0ZGIwZDY3MjcxZWM1NTg1YTM2NGI4ZTBiYTU4ZTRiZDFmZDRhZTJhNTdlMGIxMDBjOTEzNWM5YWUxYzI5MiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_purple": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFmYjMyOGMzOTQwZTVmZTcxZDcxMjQ2NTkxMzZmMWU1N2E2NWVlNDQ5OWY0NzcwNGE5ODg3OWQwNDI4OTEwIn19fQ=="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_red": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjViODI3YTlhYzIxNGIxYzFlMzM5MGE0YmVjZDhkYWE5Y2NiMzg5YjA2NjhkOTNlMzY4NGYzYjMzZmQ2OTIwOSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_white": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjdlYmY2ZjM0MmU4OTQ2NGE4OGJkMjdhMGU3ZWEwMGJkNjc0YzE5NTNjNDUxNzJjYWYzOTA3MDVhOGFhZTFiMyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "spotty_orange_yellow": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTJlNTY0ODc3M2YwY2Q3NDVlNzM2ZGY5ODIzMjZkOGZkMzMyODIzNmYyMmM5OTA2ZTNkMDc5MmIwNWVkNTZkOSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "spotty_orange_black"
+        ],
+        [
+            "spotty_orange_blue"
+        ],
+        [
+            "spotty_orange_brown"
+        ],
+        [
+            "spotty_orange_cyan"
+        ],
+        [
+            "spotty_orange_gray"
+        ],
+        [
+            "spotty_orange_green"
+        ],
+        [
+            "spotty_orange_light_blue"
+        ],
+        [
+            "spotty_orange_light_gray"
+        ],
+        [
+            "spotty_orange_lime"
+        ],
+        [
+            "spotty_orange_magenta"
+        ],
+        [
+            "spotty_orange_orange"
+        ],
+        [
+            "spotty_orange_pink"
+        ],
+        [
+            "spotty_orange_purple"
+        ],
+        [
+            "spotty_orange_red"
+        ],
+        [
+            "spotty_orange_white"
+        ],
+        [
+            "spotty_orange_yellow"
+        ]
+    ]
+}

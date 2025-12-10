@@ -1,0 +1,429 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:custom_name": "{\"italic\":false,\"text\":\"Light_Gray Group\"}",
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzA5NTRjODVjOTc0YTgyYmNkMjRkNDMyOWIzOGNlZjczMGVmMTU1NzhiYzVjYzFmODA5MjdjOTMwMDFjN2ExNyJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": "Light_Gray Group",
+        "description": "All 16 light_gray blockfish variants",
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:by_shape/blockfish/root",
+    "criteria": {
+        "blockfish_light_gray_black": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmI5ZDljYmMwY2I2NmI3ZDA0NWVlZGM4ZjBjMzFiZTdjNzIwZGIzNWE3Mzk4YzVlZWYxODBiNDQxNzlmOTk4MyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ4ZDUzYTNmMjQ4ODU0NTUxZDhlMDg5ZGNjYzc5ZmJmZDljMDIwZjM0ZTIyYTIyNGNjNmM0YmYwYTE0NDc3YiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_brown": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThhNTQ2MDE0OTk1NGFmZjY3NDQ3M2E5NDIzODZkZTYzNTdhY2QzYTMzYzdiZDRhZDZhNzFmODQ0ZGEwMTFhNCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_cyan": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEyNGI4YzgxNWEzZDdjZDUxNTcyYTgxNjJjZWEyZTkyNTFmODA1NjNhOTBjZWU2ODEwZGUyMDM0NWQ0NDBjNiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDZjMjI5ZTkyOGE0N2JlNzk4NzQzMGFkMDQ2NzkyNzA1YWIzMzY1YjA4OWU1NDY1ZGRlNTc5N2RiMjZhOTY0NCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_green": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzNkNDA2MGMzYmU3MTk1ZWM0NjkzNWFlMzhiNWI5MTY2ZjM5MGZkYjFiZjUyMzVhYTU4MzY2NWU5OTU2Mzk2ZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_light_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RkMmVjY2ExMGFjNjU5MzJkNWQxYTQ4OWNkNTZjNDcyNTNjMzQyZjU1MDE2ZjAwNDYzNDg5MjgyZGY0NjRmIn19fQ=="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_light_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzA5NTRjODVjOTc0YTgyYmNkMjRkNDMyOWIzOGNlZjczMGVmMTU1NzhiYzVjYzFmODA5MjdjOTMwMDFjN2ExNyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_lime": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDAxZmNiZTcxYTgwNTVkNmUyNWYwMzlmOWI4ZWM2N2U0YWQ5NjE4ZWI3YjA0OTNjYWQ2MDk0OTM0ODgzNTI2MyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_magenta": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA4YmI0MTFlMWM4OTE1YTA1NWM5OWFiNDk4YzU3YTY1ODIyNzNkMjhmMmRhOTI1NWQ2MmQ3NTI1YzQxZWM1In19fQ=="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_orange": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDE4NzRiY2E5MWE2ZjI5ZjJhOTQxYjU1M2FkZDRkMDIxOTAwOWQxMzAzNmNlYmZhMjFmNjAwZjc0YTJhNGE2YSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_pink": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWYwNDZhZDMzMjAyYWVhNDI3YmVlYzEwZGU1OGYzNDQxYWQ4Y2Y5N2IwMjI0MmFhMDQ0YjE3MTA2ODRiMWQxMyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_purple": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM3NjQxOGUxZjA2ZWQ3ODE5NTgzNTk2Yjc2YWRiNjVhMTczYTljYjQyYWJhNzY4YTJhZmFiNjMxNTk2OTk3NCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_red": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFiYjg1ZWQ1OGViNTFmN2Q3ZTFkZmQzMmZjYWVhM2MwODlhODViNzJmZTY1NjVlYWQzOTlkNjNiNzhlZWUxZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_white": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjAxM2Y3ZDI1M2Y0ZDg2YmFjOThmOTZiYzQ2OGNiY2ZmYjBiYjlkYTg5ZTczMjgxZWEzZjEzNjRjZDU2NjU1In19fQ=="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "blockfish_light_gray_yellow": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFiYmQ0NDRiMmM4MWZlYzhhNzNiMmQzNGI3Nzk2ZjJiZjY2MTQzN2VhYzBiOThhZWM0NzJmY2FiMWI5MDAyMSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "blockfish_light_gray_black"
+        ],
+        [
+            "blockfish_light_gray_blue"
+        ],
+        [
+            "blockfish_light_gray_brown"
+        ],
+        [
+            "blockfish_light_gray_cyan"
+        ],
+        [
+            "blockfish_light_gray_gray"
+        ],
+        [
+            "blockfish_light_gray_green"
+        ],
+        [
+            "blockfish_light_gray_light_blue"
+        ],
+        [
+            "blockfish_light_gray_light_gray"
+        ],
+        [
+            "blockfish_light_gray_lime"
+        ],
+        [
+            "blockfish_light_gray_magenta"
+        ],
+        [
+            "blockfish_light_gray_orange"
+        ],
+        [
+            "blockfish_light_gray_pink"
+        ],
+        [
+            "blockfish_light_gray_purple"
+        ],
+        [
+            "blockfish_light_gray_red"
+        ],
+        [
+            "blockfish_light_gray_white"
+        ],
+        [
+            "blockfish_light_gray_yellow"
+        ]
+    ]
+}

@@ -1,0 +1,429 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:custom_name": "{\"italic\":false,\"text\":\"Black Group\"}",
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmE0N2UzMDAxNzgyNTc3NGZjMmQ3NTMwZDU5MWQyYjc4YzFkZmZlNjE2ZjI1N2RhMDdmY2UyMGQwOTgxYWVhYyJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": "Black Group",
+        "description": "All 16 black clayfish variants",
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:by_shape/clayfish/root",
+    "criteria": {
+        "clayfish_black_black": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmE0N2UzMDAxNzgyNTc3NGZjMmQ3NTMwZDU5MWQyYjc4YzFkZmZlNjE2ZjI1N2RhMDdmY2UyMGQwOTgxYWVhYyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmJkMzQzMDhmNmQ3ODJlZjI1YjVkNGQ2NDE3MWIxOTM2OWQyM2Y1NDhkZjE5ZjVjMjA3YTQ2ZmIwMDhkMTc3OCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_brown": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM5ZjBjODY2Y2RmM2Q0OGVmOWZhOWRmZDdkMTEzZTc0MmVkMTdjYmQ3ZmUxMDQ1MTdlOTY1ZTg5NTExZWIxMiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_cyan": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU5ZDFiODU3MjU3OWQ5NzdjNWIxNDMyYmNjZWEyYTIxZTNlODk0MTEwODliMGIwOWRkODhiZTg1YWZjMWZjNiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFiYzllZTg4MjU1YzBhYjRlYTJlMmM1MTg1ZWY5YWUxYzk0NzRhMDE0N2M4NGJkZjVjYTgzMzM5M2Y5ODlhNSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_green": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ2YTk5OTU4N2EwZjAzZGY3MjhmNzRiMWVhMjVmZjAzYzY3OTE4YjcwZWIxZWIyODcwOTZiZmZmMWU0NGM1YSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_light_blue": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2JhY2M3NjQ2OGRmYzEzODg1YjdhNmZiNTU5ZDhjMDU3ODUxZWFiYTk1NTNjNzhjMWRkYWM3MGM3Mjk1M2VlYiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_light_gray": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjFhM2VhNTA0ZmI5Y2RkYjViY2U0YWFiNDExYWM0OTIwYjQ1MTE1ZGM3ZjIzNmM2ZmJmY2RmOTk4OWRiZjgwOSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_lime": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZiZDVmMjhiY2M1ZWFjYjhmN2YxNmZkZTJjZWI3NGViYzhiMGYzODc3NDU0YzQ4NmJlZWU0ZThmYzcxZDA4NyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_magenta": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIzOTE4ODA4Y2E3NGRjYWVmODFlYjU3YTc1Y2E1NzU4MzIyOTgxZmVjMjUxYjYzMjRkNjM0ZTg2NDJjNGQ1ZCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_orange": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTI0ZmZiOGQyMzgzN2JhMmZlYjNjZDBjODgyMzIyZTc5ODc3ZjVkMjgwZGUwMWQ3MjllNzE2MzE4MzQ0MjAwZCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_pink": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjk4MTMzOTEyYmQ3MjBmN2NkY2M4MDFlZGRlOGMxNzZiZTUyMzNiNGUxNDBmODdiMDM3YTY3NDYzMmZjNWRjNCJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_purple": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE0NjkwZjZjM2QwNTNjOWY5ZmE5MDliY2MzYjZkZTBhNzE0YjE2YzZlMDQ4OWFmY2Y5YmE5YjUyZjZiMjg0MSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_red": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDczMTJhNmEyZjk0OGJhZDg0M2M0M2U4Nzg2MzdlNzM5MzU1NDgzNDZmNjQzMTEzZjIxNmExNDhmNGI2OTk1YyJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_white": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjJjNDU0N2U5ZjBiMWE4ZjAyNWQ3MTc1MzEzOTFmMTA1YmI2MWU1N2Q0ZDhhN2FjNDg0M2M0OTViMDE3NGI1YSJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "clayfish_black_yellow": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzBmNGZkNGQ3MDAyN2Y0NzI4MmQxY2U5M2Q5Yjc0OTg2ZTg3MTQ0ZGJmMDQ4ZDA4Yjk3NWRlYTdkNTMyMjk1ZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "clayfish_black_black"
+        ],
+        [
+            "clayfish_black_blue"
+        ],
+        [
+            "clayfish_black_brown"
+        ],
+        [
+            "clayfish_black_cyan"
+        ],
+        [
+            "clayfish_black_gray"
+        ],
+        [
+            "clayfish_black_green"
+        ],
+        [
+            "clayfish_black_light_blue"
+        ],
+        [
+            "clayfish_black_light_gray"
+        ],
+        [
+            "clayfish_black_lime"
+        ],
+        [
+            "clayfish_black_magenta"
+        ],
+        [
+            "clayfish_black_orange"
+        ],
+        [
+            "clayfish_black_pink"
+        ],
+        [
+            "clayfish_black_purple"
+        ],
+        [
+            "clayfish_black_red"
+        ],
+        [
+            "clayfish_black_white"
+        ],
+        [
+            "clayfish_black_yellow"
+        ]
+    ]
+}

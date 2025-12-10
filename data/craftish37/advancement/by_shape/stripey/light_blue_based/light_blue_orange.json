@@ -1,0 +1,80 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:custom_name": "{\"italic\":false,\"text\":\"Light_Blue-Orange Stripey Head\"}",
+                "minecraft:profile": {
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I4ZjU3MGY3ZmYyNDkyZmJjYTNhN2YwNjMyNzc1NzYxYTZhZGNlNDk2ZTkyMDkxNWFhNzhlNTA0MTcyMDk2ZiJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": {
+            "translate": "advancement.catch.type_bodyColor_patternColor.title",
+            "with": [
+                {
+                    "translate": "fish.type.stripey"
+                },
+                {
+                    "translate": "fish.color.light_blue"
+                },
+                {
+                    "translate": "fish.color.orange"
+                }
+            ]
+        },
+        "description": {
+            "translate": "advancement.catch.type_bodyColor_patternColor.description",
+            "with": [
+                {
+                    "translate": "fish.type.stripey"
+                },
+                {
+                    "translate": "fish.color.light_blue"
+                },
+                {
+                    "translate": "fish.color.orange"
+                }
+            ]
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "parent": "craftish37:by_shape/stripey/light_blue_based/light_blue_magenta",
+    "criteria": {
+        "got_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:player_head"
+                        ],
+                        "components": {
+                            "minecraft:profile": {
+                                "properties": [
+                                    {
+                                        "name": "textures",
+                                        "value": "eyJ0ZXh0dXJlcyI6IHsiU0tJTiI6IHsidXJsIjogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I4ZjU3MGY3ZmYyNDkyZmJjYTNhN2YwNjMyNzc1NzYxYTZhZGNlNDk2ZTkyMDkxNWFhNzhlNTA0MTcyMDk2ZiJ9fX0="
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "got_item"
+        ]
+    ]
+}
